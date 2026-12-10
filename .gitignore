@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+pipeline/work/
+pipeline/output/
+pipeline/input.xlsx
+work/
